@@ -4,7 +4,7 @@
     "squadUrlTemplate": "https://api.fifa.com/api/v3/teams/{teamId}/squad?idCompetition=17&idSeason=285023&language=en",
     "wikipediaSquadsUrl": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads"
   },
-  "fetchedAt": "2026-12-08T09:54:31.394Z",
+  "fetchedAt": "2026-12-09T09:46:15.695Z",
   "seasonId": "285023",
   "competitionId": "17",
   "count": 48,
